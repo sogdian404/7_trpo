@@ -1,22 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\",
+  "WorkspaceRootPath": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|c:\\users\\st310-10\\desktop\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|e:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|solutionrelative:7_trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|c:\\users\\st310-10\\desktop\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|e:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|solutionrelative:7_trpo\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|e:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|solutionrelative:7_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|c:\\users\\st310-10\\desktop\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|solutionrelative:7_trpo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|e:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|solutionrelative:7_trpo\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|c:\\users\\st310-10\\desktop\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|solutionrelative:7_trpo\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|e:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\7_trpo\\7_trpo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C759FDD4-3551-42EB-8DAA-A98A761AA594}|7_TRPO\\7_TRPO.csproj|solutionrelative:7_trpo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,41 +30,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Pacient.cs",
-              "DocumentMoniker": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\Pacient.cs",
-              "RelativeDocumentMoniker": "7_TRPO\\Pacient.cs",
-              "ToolTip": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\Pacient.cs",
-              "RelativeToolTip": "7_TRPO\\Pacient.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAANAAAAAAAAAA==",
+              "Title": "Patient.cs",
+              "DocumentMoniker": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\Patient.cs",
+              "RelativeDocumentMoniker": "7_TRPO\\Patient.cs",
+              "ToolTip": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\Patient.cs",
+              "RelativeToolTip": "7_TRPO\\Patient.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAYwIoAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-05T11:35:31.279Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Doctor.cs",
-              "DocumentMoniker": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\Doctor.cs",
-              "RelativeDocumentMoniker": "7_TRPO\\Doctor.cs",
-              "ToolTip": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\Doctor.cs",
-              "RelativeToolTip": "7_TRPO\\Doctor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-31T06:54:16.884Z",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "7_TRPO\\MainWindow.xaml",
+              "ToolTip": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml",
+              "RelativeToolTip": "7_TRPO\\MainWindow.xaml",
+              "ViewState": "AgIAAGUAAAAAAAAAAADwv3UAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T08:05:36.135Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml",
+              "DocumentMoniker": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml",
               "RelativeDocumentMoniker": "7_TRPO\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml",
+              "ToolTip": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml",
               "RelativeToolTip": "7_TRPO\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-10-31T06:49:34.441Z",
@@ -70,13 +78,26 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "7_TRPO\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\st310-10\\Desktop\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\MainWindow.xaml.cs",
               "RelativeToolTip": "7_TRPO\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAowBkAAAC8AAAAAAAAAA==",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAlwIsAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-31T06:49:31.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\Doctor.cs",
+              "RelativeDocumentMoniker": "7_TRPO\\Doctor.cs",
+              "ToolTip": "E:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\7_TRPO\\7_TRPO\\Doctor.cs",
+              "RelativeToolTip": "7_TRPO\\Doctor.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAswBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:54:16.884Z",
               "EditorCaption": ""
             }
           ]
